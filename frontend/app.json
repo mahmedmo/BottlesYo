@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "BottlesYo",
+    "slug": "bottlesyo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bottlesyo.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "BottlesYo needs your location to show nearby bottle pins and help you navigate to pickups.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "BottlesYo needs your location to show nearby bottle pins and help you navigate to pickups.",
+        "NSCameraUsageDescription": "BottlesYo needs camera access to take photos of bottle collections.",
+        "NSPhotoLibraryUsageDescription": "BottlesYo needs photo library access to upload bottle collection photos."
+      }
+    },
+    "android": {
+      "package": "com.bottlesyo.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-location",
+      "expo-camera",
+      "expo-image-picker"
+    ],
+    "scheme": "bottlesyo",
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
